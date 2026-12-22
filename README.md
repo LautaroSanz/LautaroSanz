@@ -79,12 +79,7 @@ Plataforma de **análisis geoespacial multicriterio** para desarrollo territoria
 ### 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LautaroSanz&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LautaroSanz&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LautaroSanz&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+  <img src="https://streak-stats.demolab.com?user=LautaroSanz&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" width="80%" />
 </p>
 
 <!-- Footer -->
