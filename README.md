@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=620&lines=kubectl+get+pods+--all-namespaces;terraform+plan+%E2%86%92+0+to+destroy+%F0%9F%98%8C;Construyendo+plataformas+en+GCP+para+banca+regulada;Jenkins+%E2%80%A2+GKE+%E2%80%A2+Cilium+%E2%80%A2+Terraform;LLMOps+%2F+MLOps+sobre+infraestructura+real" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=4FC3F7&center=true&vCenter=true&width=620&lines=kubectl+get+pods+--all-namespaces;terraform+plan+%E2%86%92+0+to+destroy+%F0%9F%98%8C;Plataformas+GCP+en+entornos+de+alta+regulaci%C3%B3n;Jenkins+%E2%80%A2+GKE+%E2%80%A2+Cilium+%E2%80%A2+Terraform;LLMOps+%2F+MLOps+sobre+infraestructura+real" alt="Typing SVG" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 ```yaml
 nombre:     Lautaro Sanz
 rol:        Platform / Cloud Engineer @ itmind
-hoy:        Plataforma GCP de un banco líder de Argentina (entorno regulado)
+hoy:        Plataformas GCP en entornos de alta regulación
 foco:       GKE · Terraform · CI/CD con Jenkins · Networking (Cilium / Dataplane V2) · Observabilidad
 apuntando:  AI Platform — MLOps / LLMOps sobre infraestructura productiva
 estudio:    Ing. en Sistemas @ UTN — último año
