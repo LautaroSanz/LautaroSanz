@@ -41,10 +41,12 @@ premio:     🏆 Premio Binacional a la Innovación Tecnológica Italia–Argent
 <tr>
 <td width="50%" valign="top">
 
-#### 🎮 oh-my-devops
-Ecosistema de **juegos para aprender DevOps jugando**: Linux, Git, Docker, Kubernetes, Helm, CI/CD, IaC, Networking, Cloud y Monitoring. Un juego por dominio.
+#### 🎮 [oh-my-devops](https://github.com/LautaroSanz/oh-my-devops)
+**10 juegos para aprender DevOps jugando**, con terminales simuladas que mantienen un modelo real del sistema: Linux, Git, Docker, Kubernetes, Helm, CI/CD, IaC, Networking, Cloud y Monitoring.
 
-`TypeScript` `Next.js` `Vercel`
+▶️ **[Jugar ahora](https://oh-my-devops.vercel.app)**
+
+`TypeScript` `Svelte` `Vercel`
 
 </td>
 <td width="50%" valign="top">
